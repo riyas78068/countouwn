@@ -1,0 +1,63 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    font-family: "playfair";
+}
+body{
+   background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(pexels-belle-co-99483-799964.jpg);
+   color: white;
+   background-position: center;
+   background-size: cover;
+   align-items: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   text-align: center;
+   margin-top: 130px;
+  
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+.box{
+    font-size: 20px;
+}
+h2{
+    font-size: 29px;
+}
+.h{
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 900;
+    
+}
+
+
+@media (min-width:576px){
+    .box{
+        font-size:27px;
+    }
+    .h{
+        font-size: 53px
+    }
+    h2{
+        font-size: 40px;
+    }
+} 
+
+@media (min-width:768px){
+       .box{
+        font-size:35px;
+    }
+    .h{
+        font-size: 59px
+    }
+    h2{
+        font-size: 43px;
+    }
+}
+
